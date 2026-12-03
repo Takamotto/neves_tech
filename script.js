@@ -803,6 +803,27 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   };
 
+  /* Banknote reveal animation on #work scroll */
+  gsap.fromTo(
+    "#banknote",
+    { opacity: 0, y: 40, rotation: -8, scale: 0.85 },
+    {
+      opacity: 1,
+      y: 0,
+      rotation: 0,
+      scale: 1,
+      duration: 1.4,
+      ease: "power3.out",
+      scrollTrigger: {
+        trigger: "#work",
+        start: "top 82%",
+        end: "top 55%",
+        scrub: false,
+        once: true
+      }
+    }
+  );
+
   function computeDesktopSvgGeometry() {
     const stage = document.getElementById("processStage");
     const svg = document.getElementById("processSvgDesktop");
@@ -958,6 +979,40 @@ document.addEventListener("DOMContentLoaded", () => {
           }
         }
       );
+    });
+
+    /* Defined clouds parallax (distinct shapes) */
+    gsap.to(".cloud-layer--back", {
+      yPercent: 30,
+      ease: "none",
+      scrollTrigger: {
+        trigger: ".clouds-section",
+        start: "top bottom",
+        end: "bottom top",
+        scrub: 0.35
+      }
+    });
+
+    gsap.to(".cloud-layer--mid", {
+      yPercent: -20,
+      ease: "none",
+      scrollTrigger: {
+        trigger: ".clouds-section",
+        start: "top bottom",
+        end: "bottom top",
+        scrub: 0.5
+      }
+    });
+
+    gsap.to(".cloud-layer--front", {
+      yPercent: 40,
+      ease: "none",
+      scrollTrigger: {
+        trigger: ".clouds-section",
+        start: "top bottom",
+        end: "bottom top",
+        scrub: 0.6
+      }
     });
 
     // Section 6: Projects Scrubbed Stagger Reveal
