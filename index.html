@@ -207,55 +207,9 @@
           <img src="./assets/wallet-showcase.jpg" alt="Carteira preta em pedra iluminada com brilho azul" class="wallet-img">
         </div>
 
-        <!-- R$ 100 Banknote emerging from wallet -->
+        <!-- R$ 100 Banknote — substituir pelo src da sua imagem quando tiver -->
         <div class="banknote" id="banknote" aria-hidden="true">
-          <svg viewBox="0 0 340 190" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="noteGrad" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#f0f9ff"/>
-                <stop offset="50%" stop-color="#dcecff"/>
-                <stop offset="100%" stop-color="#bcd7ff"/>
-              </linearGradient>
-              <filter id="noteShadow" x="-20%" y="-20%" width="140%" height="140%">
-                <feGaussianBlur stdDeviation="6" in="SourceAlpha" result="blur"/>
-                <feOffset in="blur" dx="4" dy="8" result="offsetBlur"/>
-                <feComponentTransfer>
-                  <feFuncA type="linear" slope="0.35"/>
-                </feComponentTransfer>
-                <feMerge>
-                  <feMergeNode/>
-                  <feMergeNode in="SourceGraphic"/>
-                </feMerge>
-              </filter>
-            </defs>
-
-            <!-- Note body -->
-            <rect x="10" y="10" width="320" height="170" rx="14" ry="14" fill="url(#noteGrad)" stroke="#2a9be2" stroke-width="2"/>
-
-            <!-- Decorative corners -->
-            <rect x="22" y="22" width="34" height="34" rx="6" fill="none" stroke="#2a9be2" stroke-width="2"/>
-            <rect x="284" y="134" width="34" height="34" rx="6" fill="none" stroke="#2a9be2" stroke-width="2"/>
-
-            <!-- R$ 100 text -->
-            <text x="42" y="56" font-family="Arial, sans-serif" font-weight="bold" font-size="26" fill="#0b2f8f">R$</text>
-            <text x="78" y="56" font-family="Arial, sans-serif" font-weight="bold" font-size="26" fill="#0b2f8f">100</text>
-
-            <!-- Side bands -->
-            <rect x="10" y="46" width="16" height="170" rx="8" fill="#3880ff"/>
-            <rect x="314" y="46" width="16" height="170" rx="8" fill="#3880ff"/>
-
-            <!-- Ornamental circles -->
-            <circle cx="290" cy="46" r="10" fill="none" stroke="#2a9be2" stroke-width="2"/>
-            <circle cx="50" cy="144" r="10" fill="none" stroke="#2a9be2" stroke-width="2"/>
-
-            <!-- Security strip -->
-            <rect x="170" y="10" width="6" height="170" rx="3" fill="#3880ff" opacity="0.5"/>
-
-            <!-- Small decorative lines -->
-            <line x1="42" y1="84" x2="298" y2="84" stroke="#8fc2ff" stroke-width="1.5"/>
-            <line x1="42" y1="108" x2="240" y2="108" stroke="#8fc2ff" stroke-width="1.5"/>
-            <line x1="42" y1="132" x2="190" y2="132" stroke="#8fc2ff" stroke-width="1.5"/>
-          </svg>
+          <img src="" alt="R$ 100 banknote" class="banknote-img" style="display:none;">
         </div>
       </div>
 
@@ -367,22 +321,25 @@
 
       <!-- Defined cloud layers (more visible, distinct shapes) -->
       <div class="defined-clouds" aria-hidden="true">
+        <!-- Back layer: large soft clouds -->
         <div class="defined-cloud cloud-layer--back" data-cloud-layer="defined-back">
-          <svg viewBox="0 0 340 140" preserveAspectRatio="none">
-            <path d="M20 80 Q40 60 70 60 Q100 60 110 30 Q140 30 160 50 Q190 50 200 20 Q230 20 250 40 Q280 40 300 60 Q320 60 340 40 Q340 70 300 90 Q260 110 200 110 Q140 110 100 90 Q60 90 20 80 Z" fill="#dcecff" opacity="0.9"/>
-            <path d="M50 70 Q70 50 100 50 Q130 50 140 20 Q170 20 180 40 Q210 40 220 10 Q250 10 270 30 Q300 30 320 50 Q340 50 340 80 Q300 100 240 100 Q180 100 140 80 Q100 80 50 70 Z" fill="#FFFFFF" opacity="0.7"/>
+          <svg viewBox="0 0 560 220" preserveAspectRatio="none">
+            <path d="M20 120 Q60 100 110 110 Q160 120 220 100 Q280 90 340 100 Q400 110 460 90 Q520 80 560 100 Q560 130 520 150 Q440 160 360 150 Q280 150 200 140 Q120 140 50 125 Z" fill="#dcecff" opacity="0.75"/>
+            <path d="M100 140 Q140 120 190 130 Q240 140 300 130 Q360 130 420 130 Q480 130 540 140 Q560 160 500 170 Q400 180 300 170 Q200 170 120 150 Z" fill="#bcd7ff" opacity="0.6"/>
           </svg>
         </div>
+        <!-- Mid layer: medium clouds -->
         <div class="defined-cloud cloud-layer--mid" data-cloud-layer="defined-mid">
-          <svg viewBox="0 0 400 160" preserveAspectRatio="none">
-            <path d="M30 90 Q50 70 80 70 Q110 70 120 40 Q150 40 170 60 Q200 60 210 30 Q240 30 260 50 Q290 50 310 70 Q330 70 350 50 Q400 50 400 80 Q360 100 300 120 Q240 120 180 100 Q120 100 60 80 Z" fill="#bcd7ff" opacity="0.85"/>
-            <path d="M60 80 Q80 60 110 60 Q140 60 150 30 Q180 30 190 50 Q220 50 230 20 Q260 20 280 40 Q310 40 330 60 Q350 60 350 90 Q310 110 250 110 Q190 110 150 90 Q110 90 60 80 Z" fill="#dcecff" opacity="0.65"/>
+          <svg viewBox="0 0 500 180" preserveAspectRatio="none">
+            <path d="M40 100 Q80 80 130 90 Q180 100 240 90 Q300 90 360 100 Q420 110 440 80 Q460 60 420 60 Q360 70 300 70 Q240 80 180 90 Q100 90 40 100 Z" fill="#FFFFFF" opacity="0.85"/>
+            <path d="M150 120 Q190 100 240 110 Q300 120 360 110 Q420 110 460 100 Q480 90 440 90 Q380 100 300 110 Q220 120 150 120 Z" fill="#dcecff" opacity="0.7"/>
           </svg>
         </div>
+        <!-- Front layer: smaller, sharper clouds -->
         <div class="defined-cloud cloud-layer--front" data-cloud-layer="defined-front">
-          <svg viewBox="0 0 380 150" preserveAspectRatio="none">
-            <path d="M40 100 Q60 80 90 80 Q120 80 130 50 Q160 50 180 70 Q210 70 220 40 Q250 40 270 60 Q300 60 320 80 Q340 80 360 60 Q380 60 380 90 Q340 110 280 130 Q220 130 160 110 Q100 110 40 90 Z" fill="#FFFFFF" opacity="0.95"/>
-            <path d="M70 90 Q90 70 120 70 Q150 70 160 40 Q190 40 200 60 Q230 60 240 30 Q270 30 290 50 Q320 50 340 70 Q360 70 380 50 Q380 80 Q340 100 Q280 120 Q220 120 Q160 100 Q100 100 Q70 90 Z" fill="#dcecff" opacity="0.75"/>
+          <svg viewBox="0 0 440 160" preserveAspectRatio="none">
+            <path d="M30 90 Q70 70 120 80 Q170 90 230 80 Q290 80 350 90 Q410 100 430 70 Q440 50 400 60 Q340 70 280 80 Q220 90 160 90 Q80 90 30 90 Z" fill="#FFFFFF" opacity="0.9"/>
+            <path d="M80 110 Q120 90 170 100 Q230 110 290 100 Q350 100 410 110 Q430 130 370 140 Q290 150 200 140 Q120 140 60 120 Z" fill="#bcd7ff" opacity="0.8"/>
           </svg>
         </div>
       </div>
