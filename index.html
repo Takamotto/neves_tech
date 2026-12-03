@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="is-preloading">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neves Tech — Sites Sob Medida que Vendem | Por Anthony Neves</title>
+  <meta name="description" content="Neves Tech por Anthony Neves. Criação de sites estratégicos do zero, landing pages de alta conversão e otimização SEO para valorizar sua marca e gerar clientes.">
+  <meta name="theme-color" content="#01040f">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2301040f'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%232a9be2' stroke-width='2.5'/%3E%3Cpath d='M16 44V20h5.4l11.8 15.6V20H38v24h-5.2L21 28.4V44H16z' fill='%23FFFFFF'/%3E%3Cpath d='M40 24.5V20h14v4.5h-4.6V44h-4.8V24.5H40z' fill='%233880ff'/%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- =========================================================
+       PRELOADER
+       ========================================================= -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-center">
+      <div class="preloader-brand">NEVES TECH</div>
+      <div class="preloader-sub">BY ANTHONY NEVES</div>
+    </div>
+    <div class="preloader-counter preloader-count" id="preloaderCounter">0%</div>
+    <div class="preloader-track">
+      <div class="preloader-bar" id="preloaderBar"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       FLOATING BOTTOM-RIGHT BAR
+       ========================================================= -->
+  <aside class="floating-bar" id="floatingBar" aria-label="Acesso rápido para orçamento">
+    <a href="#top" class="floating-monogram" aria-label="Neves Tech — Topo">
+      <svg width="34" height="34" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="37" height="37" rx="10" stroke="#2a9be2" stroke-opacity="0.65" stroke-width="1.5"/>
+        <path d="M9.5 28.5V11.5H13.3L20.8 21.8V11.5H24.2V28.5H20.5L12.9 18.1V28.5H9.5Z" fill="#FFFFFF"/>
+        <path d="M25.5 14.8V11.5H33V14.8H30.9V28.5H27.6V14.8H25.5Z" fill="#3880ff"/>
+      </svg>
+    </a>
+    <a href="https://wa.me/5592995240536" class="cta-primary cta-primary--compact js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+      <span class="cta-fill cta-fill--blue" aria-hidden="true"></span>
+      <span class="cta-fill cta-fill--white" aria-hidden="true"></span>
+      <span class="cta-label" data-i18n="cta_quote">Solicitar orçamento</span>
+      <span class="cta-chip" aria-hidden="true">
+        <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </a>
+  </aside>
+
+  <!-- =========================================================
+       SECTION 1: HERO (#top)
+       ========================================================= -->
+  <header class="creative-hero" id="top">
+    <div class="hero-media" aria-hidden="true">
+      <img src="./assets/nevestech_banner.png" alt="Neves Tech — Banner" class="hero-portrait">
+      <div class="hero-blue-tint"></div>
+      <div class="hero-rim-glow"></div>
+      <div class="hero-vignette"></div>
+    </div>
+
+    <!-- Top Navigation -->
+    <nav class="creative-nav" aria-label="Navegação principal">
+      <div class="nav-pills" id="navPills">
+        <a href="#top" class="nav-pill is-active" data-nav="top" data-i18n="nav_home">Início</a>
+        <a href="#projects" class="nav-pill" data-nav="projects" data-i18n="nav_projects">Projetos</a>
+        <a href="#processo" class="nav-pill" data-nav="processo" data-i18n="nav_delivery">Entrega</a>
+        <a href="#diferenciais" class="nav-pill" data-nav="diferenciais" data-i18n="nav_differentials">Diferenciais</a>
+      </div>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Selecionar idioma">
+          <span class="lang-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+          </span>
+          <button type="button" class="lang-btn is-active" data-lang="pt" title="Português (Brasil)" aria-label="Português">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="12" fill="#009B3A"/>
+              <polygon points="12,3.5 21,12 12,20.5 3,12" fill="#FEDF00"/>
+              <circle cx="12" cy="12" r="4.2" fill="#002776"/>
+              <path d="M8.3 11.4c2.4-.9 5.1-.5 7.4.8" stroke="#FFFFFF" stroke-width="0.9" fill="none"/>
+            </svg>
+          </button>
+          <button type="button" class="lang-btn" data-lang="en" title="English (US)" aria-label="English">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <clipPath id="usFlagClip"><circle cx="12" cy="12" r="12"/></clipPath>
+              <g clip-path="url(#usFlagClip)">
+                <rect width="24" height="24" fill="#FFFFFF"/>
+                <rect y="0" width="24" height="2.4" fill="#B22234"/>
+                <rect y="4.8" width="24" height="2.4" fill="#B22234"/>
+                <rect y="9.6" width="24" height="2.4" fill="#B22234"/>
+                <rect y="14.4" width="24" height="2.4" fill="#B22234"/>
+                <rect y="19.2" width="24" height="2.4" fill="#B22234"/>
+                <rect width="12" height="12" fill="#3C3B6E"/>
+                <circle cx="3.5" cy="3.5" r="0.7" fill="#fff"/><circle cx="6.5" cy="3.5" r="0.7" fill="#fff"/><circle cx="9.5" cy="3.5" r="0.7" fill="#fff"/>
+                <circle cx="5" cy="6" r="0.7" fill="#fff"/><circle cx="8" cy="6" r="0.7" fill="#fff"/>
+                <circle cx="3.5" cy="8.5" r="0.7" fill="#fff"/><circle cx="6.5" cy="8.5" r="0.7" fill="#fff"/><circle cx="9.5" cy="8.5" r="0.7" fill="#fff"/>
+              </g>
+            </svg>
+          </button>
+        </div>
+
+        <button type="button" class="creative-burger" id="burgerBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu Drawer -->
+    <div class="creative-mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="#top" class="mobile-link" data-i18n="nav_home">Início</a>
+      <a href="#projects" class="mobile-link" data-i18n="nav_projects">Projetos</a>
+      <a href="#processo" class="mobile-link" data-i18n="nav_delivery">Entrega</a>
+      <a href="#diferenciais" class="mobile-link" data-i18n="nav_differentials">Diferenciais</a>
+      <a href="#contact" class="mobile-link mobile-link--accent">
+        <span data-i18n="nav_contact">Contato</span>
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <!-- Hero Left Content -->
+    <div class="creative-left" id="services">
+      <h1 data-i18n="hero_h1">FAÇA SUA MARCA TER UM SITE QUE REALMENTE VENDE POR VOCÊ</h1>
+      <p data-i18n="hero_sub">Do primeiro clique à decisão, a Neves Tech cria sites que valorizam sua marca e geram clientes.</p>
+      <div class="hero-ctas">
+        <a href="https://wa.me/5592995240536" class="cta-primary js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+          <span class="cta-fill cta-fill--blue" aria-hidden="true"></span>
+          <span class="cta-fill cta-fill--white" aria-hidden="true"></span>
+          <span class="cta-label" data-i18n="cta_quote">Solicitar orçamento</span>
+          <span class="cta-chip" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+        <a href="#projects" class="cta-secondary" data-i18n="nav_projects">Projetos</a>
+      </div>
+    </div>
+
+    <!-- Hero Bottom-Right Content -->
+    <div class="creative-right" id="about">
+      <h2 data-i18n="hero_right_h2">PROJETOS DO ZERO</h2>
+      <p data-i18n="hero_right_p">Não usamos templates! Cada projeto da Neves Tech nasce da essência da sua marca, criado sob medida por Anthony Neves para construir uma presença impossível de confundir.</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 2: VALUE PROPOSITION / SOCIAL PROOF (#vantagens)
+         ========================================================= -->
+    <section class="value-section" id="vantagens">
+      <div class="value-container">
+        <div class="value-left">
+          <span class="value-tag" data-i18n="val_tag">PENSE NISSO</span>
+          <h2>
+            <span data-i18n="val_h2_pre">A percepção de valor está totalmente ligada </span><span class="value-grad" data-i18n="val_h2_accent">ao visual.</span>
+          </h2>
+          <div class="value-social">
+            <div class="value-avatars" aria-hidden="true">
+              <span class="avatar-dot avatar-dot--1">
+                <svg viewBox="0 0 40 40"><circle cx="20" cy="15" r="7" fill="#dcecff"/><path d="M7 36c1.8-7 7-10.5 13-10.5S31.2 29 33 36" fill="#8fc2ff"/></svg>
+              </span>
+              <span class="avatar-dot avatar-dot--2">
+                <svg viewBox="0 0 40 40"><circle cx="20" cy="15" r="7" fill="#FFFFFF"/><path d="M7 36c1.8-7 7-10.5 13-10.5S31.2 29 33 36" fill="#3880ff"/></svg>
+              </span>
+              <span class="avatar-dot avatar-dot--3">
+                <svg viewBox="0 0 40 40"><circle cx="20" cy="15" r="7" fill="#bcd7ff"/><path d="M7 36c1.8-7 7-10.5 13-10.5S31.2 29 33 36" fill="#2a9be2"/></svg>
+              </span>
+              <span class="avatar-dot avatar-dot--4">
+                <svg viewBox="0 0 40 40"><circle cx="20" cy="15" r="7" fill="#eff6fb"/><path d="M7 36c1.8-7 7-10.5 13-10.5S31.2 29 33 36" fill="#0076c2"/></svg>
+              </span>
+            </div>
+            <span class="value-social-text" data-i18n="val_social">+150 clientes atendidos</span>
+          </div>
+        </div>
+
+        <div class="value-right">
+          <p class="value-lead" data-i18n="val_lead">Você pode ter um ótimo serviço, um ótimo produto e até potencial para vender muito mais. Mas se o seu site não passa confiança, não valoriza o que você faz e não deixa claro por que alguém deveria escolher você, muita oportunidade acaba ficando pelo caminho... e você sabe disso!</p>
+          <p class="value-muted" data-i18n="val_muted">A missão da Neves Tech é fazer seu negócio parecer tão bom quanto ele realmente é, despertar mais interesse e ajudar mais pessoas a chegarem até você, prontas para comprar.</p>
+          <a href="https://wa.me/5592995240536" class="value-cta js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+            <span class="cta-label" data-i18n="cta_quote">Solicitar orçamento</span>
+            <span class="value-cta-chip" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: WALLET CONVERSION SHOWCASE (#work)
+         ========================================================= -->
+    <section class="wallet-section" id="work">
+      <!-- Architectural blueprint rules + crosshairs -->
+      <div class="wallet-grid-lines" aria-hidden="true">
+        <span class="wl-line wl-line--v1"></span>
+        <span class="wl-line wl-line--v2"></span>
+        <span class="wl-line wl-line--h1"></span>
+        <span class="wl-cross wl-cross--l">+</span>
+        <span class="wl-cross wl-cross--r">+</span>
+      </div>
+
+      <h2 class="wallet-headline" data-i18n="wallet_h2">UM NOVO SITE PODE FAZER SUA EMPRESA VENDER MUITO MAIS</h2>
+
+      <div class="wallet-visual">
+        <div class="wallet-art">
+          <img src="./assets/wallet-showcase.jpg" alt="Carteira preta em pedra iluminada com brilho azul" class="wallet-img">
+        </div>
+      </div>
+
+      <p class="wallet-copy wallet-copy--left" data-i18n="wallet_left">Seu negócio ganha mais credibilidade desde a primeira visita ao site.</p>
+
+      <div class="wallet-right-block">
+        <p class="wallet-copy" data-i18n="wallet_right">Menos visitantes perdidos. Mais pessoas virando clientes.</p>
+        <a href="https://wa.me/5592995240536" class="wallet-cta js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+          <span class="cta-label" data-i18n="cta_quote_short">Solicite Orçamento</span>
+          <span class="wallet-cta-chip" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: STATS / RESULTS IN NUMBERS (#resultados)
+         ========================================================= -->
+    <section class="stats-section" id="resultados">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-value" data-prefix="+" data-target="150" data-suffix="">+150</div>
+          <div class="stat-label" data-i18n="stat_1">Clientes atendidos</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value" data-prefix="+" data-target="20" data-suffix="">+20</div>
+          <div class="stat-label" data-i18n="stat_2">Nichos diferentes</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value" data-prefix="+" data-target="7" data-suffix="K">+7K</div>
+          <div class="stat-label" data-i18n="stat_3">Pessoas acompanham nosso trabalho</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value" data-prefix="" data-target="100" data-suffix="%">100%</div>
+          <div class="stat-label" data-i18n="stat_4">Projetos personalizados</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: 3-LAYER ATMOSPHERIC CLOUD TRANSITION
+         ========================================================= -->
+    <section class="clouds-section fraaame-section" aria-hidden="true">
+      <div class="fraaame-cloud-layer fraaame-layer--back" data-cloud-layer="back">
+        <svg class="cloud-svg" viewBox="0 0 1440 620" preserveAspectRatio="none">
+          <defs>
+            <filter id="fcBlurBack" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="44"/>
+            </filter>
+            <radialGradient id="fcBlueDeep" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#0076c2" stop-opacity="0.58"/>
+              <stop offset="55%" stop-color="#0b2f8f" stop-opacity="0.34"/>
+              <stop offset="100%" stop-color="#01040f" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <g filter="url(#fcBlurBack)">
+            <ellipse class="fc-drift" cx="220" cy="240" rx="290" ry="115" fill="url(#fcBlueDeep)"/>
+            <ellipse class="fc-drift" cx="560" cy="195" rx="340" ry="125" fill="url(#fcBlueDeep)"/>
+            <ellipse class="fc-drift" cx="940" cy="220" rx="320" ry="120" fill="url(#fcBlueDeep)"/>
+            <ellipse class="fc-drift" cx="1260" cy="255" rx="280" ry="110" fill="url(#fcBlueDeep)"/>
+            <ellipse class="fc-drift" cx="380" cy="340" rx="310" ry="115" fill="url(#fcBlueDeep)"/>
+            <ellipse class="fc-drift" cx="1090" cy="340" rx="310" ry="115" fill="url(#fcBlueDeep)"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="fraaame-cloud-layer fraaame-layer--mid" data-cloud-layer="mid">
+        <svg class="cloud-svg" viewBox="0 0 1440 620" preserveAspectRatio="none">
+          <defs>
+            <filter id="fcBlurMid" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="30"/>
+            </filter>
+            <radialGradient id="fcBlueGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#dcecff" stop-opacity="0.75"/>
+              <stop offset="45%" stop-color="#3880ff" stop-opacity="0.46"/>
+              <stop offset="100%" stop-color="#071d38" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <g filter="url(#fcBlurMid)">
+            <ellipse cx="190" cy="360" rx="290" ry="110" fill="url(#fcBlueGlow)"/>
+            <ellipse cx="520" cy="330" rx="340" ry="130" fill="url(#fcBlueGlow)"/>
+            <ellipse cx="890" cy="345" rx="350" ry="128" fill="url(#fcBlueGlow)"/>
+            <ellipse cx="1250" cy="365" rx="300" ry="112" fill="url(#fcBlueGlow)"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="fraaame-cloud-layer fraaame-layer--front" data-cloud-layer="front">
+        <svg class="cloud-svg" viewBox="0 0 1440 620" preserveAspectRatio="none">
+          <defs>
+            <filter id="fcBlurFront" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="24"/>
+            </filter>
+            <linearGradient id="fcWhiteMist" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#dcecff" stop-opacity="0.45"/>
+              <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/>
+            </linearGradient>
+          </defs>
+          <g filter="url(#fcBlurFront)">
+            <ellipse cx="170" cy="510" rx="360" ry="145" fill="url(#fcWhiteMist)"/>
+            <ellipse cx="540" cy="495" rx="390" ry="160" fill="url(#fcWhiteMist)"/>
+            <ellipse cx="930" cy="505" rx="400" ry="155" fill="url(#fcWhiteMist)"/>
+            <ellipse cx="1300" cy="518" rx="340" ry="148" fill="url(#fcWhiteMist)"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: PORTFOLIO / PROJECTS (#projects)
+         ========================================================= -->
+    <section class="projects-section" id="projects">
+      <div class="projects-head">
+        <h2 class="projects-headline">
+          <span data-i18n="proj_h2_pre">Veja na prática alguns </span><span class="projects-grad" data-i18n="proj_h2_accent">projetos reais</span><span data-i18n="proj_h2_post"> feitos recentemente:</span>
+        </h2>
+        <p class="projects-sub">
+          <span data-i18n="proj_sub_1">Cada projeto nasce de uma estratégia para valorizar sua marca, </span><strong data-i18n="proj_sub_2">prender atenção e facilitar a decisão do cliente.</strong>
+        </p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: NEXUS PAY -->
+        <article class="project-card" data-project="nexus" tabindex="0" role="button" aria-label="Abrir detalhes do projeto NEXUS PAY">
+          <div class="project-thumb">
+            <div class="ui-mock ui-mock--nexus">
+              <div class="ui-browser-bar">
+                <span class="ui-dots"><i></i><i></i><i></i></span>
+                <span class="ui-url">nexuspay.com.br</span>
+              </div>
+              <div class="ui-nexus-body">
+                <div class="ui-nexus-left">
+                  <span class="ui-pill-tag">FINTECH · PIX &amp; GLOBAL</span>
+                  <h4>INFRAESTRUTURA FINANCEIRA DE ALTA ESCALA</h4>
+                  <span class="ui-btn-sim">Começar agora <svg width="10" height="10" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </div>
+                <div class="ui-nexus-card">
+                  <div class="ui-kpi-label">Receita Processada</div>
+                  <div class="ui-kpi-val">R$ 2,84M <span>+38,4%</span></div>
+                  <svg class="ui-spark" viewBox="0 0 180 56" fill="none">
+                    <defs>
+                      <linearGradient id="nexusSpark" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#3880ff" stop-opacity="0.48"/>
+                        <stop offset="100%" stop-color="#0076c2" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <path d="M4 46 C34 42, 48 24, 78 28 C108 32, 126 12, 176 8 L176 54 L4 54 Z" fill="url(#nexusSpark)"/>
+                    <path d="M4 46 C34 42, 48 24, 78 28 C108 32, 126 12, 176 8" stroke="#8fc2ff" stroke-width="2.2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-meta">
+            <div class="project-title-group">
+              <h3>NEXUS PAY</h3>
+              <span>2026</span>
+            </div>
+            <div class="project-actions">
+              <span class="project-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="project-pill" data-i18n="proj_pill">Portfolio</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: VÉRTICE AUTO -->
+        <article class="project-card" data-project="vertice" tabindex="0" role="button" aria-label="Abrir detalhes do projeto VÉRTICE AUTO">
+          <div class="project-thumb project-thumb--vertice">
+            <img src="./assets/project-2.jpg" alt="Mockup do projeto VÉRTICE AUTO" class="project-img project-img--vertice">
+          </div>
+          <div class="project-meta">
+            <div class="project-title-group">
+              <h3>VÉRTICE AUTO</h3>
+              <span>2026</span>
+            </div>
+            <div class="project-actions">
+              <span class="project-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="project-pill" data-i18n="proj_pill">Portfolio</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: LUMIÈRE ESTÉTICA -->
+        <article class="project-card" data-project="lumiere" tabindex="0" role="button" aria-label="Abrir detalhes do projeto LUMIÈRE ESTÉTICA">
+          <div class="project-thumb">
+            <div class="ui-mock ui-mock--lumiere">
+              <div class="ui-browser-bar ui-browser-bar--warm">
+                <span class="ui-dots"><i></i><i></i><i></i></span>
+                <span class="ui-url">lumiereestetica.com.br</span>
+              </div>
+              <div class="ui-lumiere-body">
+                <div class="ui-lumiere-copy">
+                  <span class="ui-lumiere-kicker">CLINIC &amp; LONGEVITY</span>
+                  <h4>Beleza arquitetada com <em>precisão.</em></h4>
+                  <span class="ui-lumiere-btn">Agendar avaliação</span>
+                </div>
+                <div class="ui-lumiere-frame">
+                  <div class="ui-lumiere-orb"></div>
+                  <div class="ui-lumiere-badge"><svg width="9" height="9" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg> 4.9 · +900 pacientes</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-meta">
+            <div class="project-title-group">
+              <h3>LUMIÈRE ESTÉTICA</h3>
+              <span>2026</span>
+            </div>
+            <div class="project-actions">
+              <span class="project-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="project-pill" data-i18n="proj_pill">Portfolio</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: IMPULSO DIGITAL -->
+        <article class="project-card" data-project="impulso" tabindex="0" role="button" aria-label="Abrir detalhes do projeto IMPULSO DIGITAL">
+          <div class="project-thumb">
+            <div class="ui-mock ui-mock--impulso">
+              <div class="ui-browser-bar">
+                <span class="ui-dots"><i></i><i></i><i></i></span>
+                <span class="ui-url">impulsodigital.co</span>
+              </div>
+              <div class="ui-impulso-body">
+                <div class="ui-impulso-head">
+                  <span class="ui-impulso-tag">GROWTH &amp; PERFORMANCE</span>
+                  <h4>Pontos Cruciais que aceleram <span>resultados.</span></h4>
+                </div>
+                <div class="ui-impulso-bento">
+                  <div class="ui-bento-box">
+                    <strong>Estrutura Blindada</strong>
+                    <small>Conversão contínua</small>
+                  </div>
+                  <div class="ui-bento-box ui-bento-box--accent">
+                    <strong>+312% ROI</strong>
+                    <small>Escala com direção</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-meta">
+            <div class="project-title-group">
+              <h3>IMPULSO DIGITAL</h3>
+              <span>2026</span>
+            </div>
+            <div class="project-actions">
+              <span class="project-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="project-pill" data-i18n="proj_pill">Portfolio</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: 6-STEP PROCESS TIMELINE (#processo)
+         ========================================================= -->
+    <section class="process-timeline" id="processo">
+      <div class="process-sticky">
+        <div class="process-bg-pattern" aria-hidden="true"></div>
+
+        <div class="process-inner">
+          <h2 class="process-title">
+            <span data-i18n="proc_h2_pre">Do contato inicial à entrega: Seis </span><span class="process-grad" data-i18n="proc_h2_accent">passos.</span>
+          </h2>
+
+          <div class="process-stage" id="processStage">
+            <!-- Desktop U/S-Curve SVG Track -->
+            <svg class="process-track-svg process-track-svg--desktop" id="processSvgDesktop" viewBox="0 0 1180 420" fill="none" preserveAspectRatio="none" aria-hidden="true">
+              <path
+                class="process-line-base"
+                id="processPathBaseDesktop"
+                d="M 31 31 H 1120 Q 1148 31 1148 59 V 277 Q 1148 305 1120 305 H 31"
+                stroke="#A0A5AC"
+                stroke-opacity="0.45"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+              <path
+                class="process-line-active"
+                id="processPathDesktop"
+                d="M 31 31 H 1120 Q 1148 31 1148 59 V 277 Q 1148 305 1120 305 H 31"
+                stroke="#0076c2"
+                stroke-width="2.4"
+                stroke-linecap="round"
+              />
+            </svg>
+
+            <!-- Mobile Vertical SVG Track -->
+            <svg class="process-track-svg process-track-svg--mobile" viewBox="0 0 52 560" fill="none" preserveAspectRatio="none" aria-hidden="true">
+              <path
+                class="process-line-base"
+                d="M 26 24 V 540"
+                stroke="#A0A5AC"
+                stroke-opacity="0.4"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+              <path
+                class="process-line-active"
+                id="processPathMobile"
+                d="M 26 24 V 540"
+                stroke="#0076c2"
+                stroke-width="2.4"
+                stroke-linecap="round"
+              />
+            </svg>
+
+            <div class="process-steps-grid">
+              <!-- Top row: 1 -> 2 -> 3 -->
+              <div class="process-step is-active" data-step="1">
+                <div class="process-number">1</div>
+                <h3 data-i18n="step_1_t">Briefing</h3>
+                <p data-i18n="step_1_p">Envio um briefing para entender o que você precisa, seu momento, seu objetivo e o que o site deve resolver.</p>
+              </div>
+              <div class="process-step" data-step="2">
+                <div class="process-number">2</div>
+                <h3 data-i18n="step_2_t">Imersão</h3>
+                <p data-i18n="step_2_p">Com tudo fechado, reúno as informações do briefing e organizo o que preciso para começar o projeto.</p>
+              </div>
+              <div class="process-step" data-step="3">
+                <div class="process-number">3</div>
+                <h3 data-i18n="step_3_t">Site em desenvolvimento</h3>
+                <p data-i18n="step_3_p">Transformo o briefing em estrutura, design e desenvolvimento, construindo seu site do zero.</p>
+              </div>
+
+              <!-- Bottom row: 6 <- 5 <- 4 visually reversed on desktop -->
+              <div class="process-step process-step--6" data-step="6">
+                <div class="process-number">6</div>
+                <h3 data-i18n="step_6_t">Entrega</h3>
+                <p data-i18n="step_6_p">Seu site é publicado 100% funcional, revisado e pronto para receber visitantes e gerar novas oportunidades.</p>
+              </div>
+              <div class="process-step process-step--5" data-step="5">
+                <div class="process-number">5</div>
+                <h3 data-i18n="step_5_t">Otimização</h3>
+                <p data-i18n="step_5_p">Com tudo aprovado, otimizo a página e faço os últimos testes para deixar tudo pronto para ir ao ar.</p>
+              </div>
+              <div class="process-step process-step--4" data-step="4">
+                <div class="process-number">4</div>
+                <h3 data-i18n="step_4_t">Apresentação</h3>
+                <p data-i18n="step_4_p">Apresento a primeira versão. Se aprovada, seguimos. Se precisar, faço os ajustes finos antes da próxima etapa.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 8: DIFFERENTIALS (#diferenciais)
+         ========================================================= -->
+    <section class="why-wrap" id="diferenciais">
+      <div class="why-section">
+        <div class="why-head">
+          <h2 class="why-title">
+            <span data-i18n="why_h2_pre">Por que você deve escolher </span><span class="why-grad" data-i18n="why_h2_accent">a Neves Tech?</span>
+          </h2>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card">
+            <canvas class="why-card-canvas" data-variant="0" aria-hidden="true"></canvas>
+            <div class="why-card-body">
+              <h3 data-i18n="why_1_t">Seu site é feito do zero</h3>
+              <p data-i18n="why_1_p">Não usamos template. Seu site é desenvolvido do zero, pensando na sua marca, no seu negócio e no que você precisa vender.</p>
+            </div>
+            <div class="why-horizon" aria-hidden="true">
+              <div class="why-card-glow"></div>
+              <div class="why-horizon-arc"></div>
+            </div>
+          </article>
+
+          <article class="why-card">
+            <canvas class="why-card-canvas" data-variant="1" aria-hidden="true"></canvas>
+            <div class="why-card-body">
+              <h3 data-i18n="why_2_t">Um site seu, apenas seu.</h3>
+              <p data-i18n="why_2_p">Seu site não vai ter a mesma cara de outros trezentos do mercado. Cada detalhe nasce pensando na identidade da sua marca e na percepção que ela precisa passar.</p>
+            </div>
+            <div class="why-horizon why-horizon--mid" aria-hidden="true">
+              <div class="why-card-glow"></div>
+              <div class="why-horizon-arc"></div>
+            </div>
+          </article>
+
+          <article class="why-card">
+            <canvas class="why-card-canvas" data-variant="2" aria-hidden="true"></canvas>
+            <div class="why-card-body">
+              <h3 data-i18n="why_3_t">Estratégia antes de criar</h3>
+              <p data-i18n="why_3_p">Estudamos o seu nicho, entendemos o que funciona para o seu público e usamos isso para construir um site pensado para converter.</p>
+            </div>
+            <div class="why-horizon why-horizon--right" aria-hidden="true">
+              <div class="why-card-glow"></div>
+              <div class="why-horizon-arc"></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="why-cta-wrap">
+          <a href="https://wa.me/5592995240536" class="cta-primary cta-primary--lg js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+            <span class="cta-fill cta-fill--blue" aria-hidden="true"></span>
+            <span class="cta-fill cta-fill--white" aria-hidden="true"></span>
+            <span class="cta-label" data-i18n="cta_quote">Solicitar orçamento</span>
+            <span class="cta-chip" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 9: SEO & PLATFORM IMPACT (#plataforma)
+         ========================================================= -->
+    <section class="gateways-section" id="plataforma">
+      <div class="gateways-head">
+        <h2>
+          <span data-i18n="gw_h2_pre">Sua empresa conquistando mais espaço e atraindo </span><span class="gateways-grad" data-i18n="gw_h2_accent">mais clientes</span>
+        </h2>
+        <p data-i18n="gw_sub">O trabalho em SEO é pensado para ranquear melhor no Google e atrair clientes ideais. A sua empresa aparece quando alguém procura pelo seu serviço.</p>
+      </div>
+
+      <div class="gateways-panel">
+        <div class="gateways-panel-content">
+          <h3 data-i18n="gw_panel_h3">Soluções que impulsionam o seu negócio</h3>
+          <p data-i18n="gw_panel_p">Desde a criação do zero até a otimização em SEO para ranqueamento no Google.</p>
+        </div>
+        <div class="gateways-prism" aria-hidden="true">
+          <canvas class="gateways-prism-canvas" id="gatewaysPrismCanvas"></canvas>
+          <div class="gateways-ribs">
+            <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gateways-features">
+        <article class="feature-card gateways-feature">
+          <h3 data-i18n="gw_f1_t">Cuidado com o seu concorrente.</h3>
+          <p data-i18n="gw_f1_p">Se o site da sua empresa estiver com o SEO mal configurado, é muito mais fácil que o teu possível cliente compre do seu concorrente.</p>
+        </article>
+        <article class="feature-card gateways-feature">
+          <h3 data-i18n="gw_f2_t">Inteligências Artificiais</h3>
+          <p data-i18n="gw_f2_p">Com as novas atualizações, até as IAs estão indicando empresas bem ranqueadas e estruturadas no Google.</p>
+        </article>
+        <article class="feature-card gateways-feature">
+          <h3 data-i18n="gw_f3_t">Percepção de valor</h3>
+          <p data-i18n="gw_f3_p">Uma empresa bem ranqueada gera muito mais confiança naquele cliente que está pronto para fechar negócio.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 10: BRAND STATEMENT & 3D NT GLASS EMBLEM (#marca)
+         ========================================================= -->
+    <section class="brand-hand-section" id="marca">
+      <div class="brand-hand-inner">
+        <div class="brand-hand-copy">
+          <h2>
+            <span data-i18n="brand_h2_pre">Nosso objetivo é aumentar seus </span><span class="brand-grad" data-i18n="brand_h2_accent">resultados.</span>
+          </h2>
+          <p data-i18n="brand_p">Cada empresa tem um objetivo diferente. Por isso, na Neves Tech, Anthony Neves busca entender exatamente o que precisa acontecer para o seu investimento gerar retorno real.</p>
+        </div>
+
+        <div class="brand-emblem-stage brand-hand-art" id="emblemStage" aria-hidden="true">
+          <div class="emblem-beams"></div>
+          <div class="emblem-ring emblem-ring--outer"></div>
+          <div class="emblem-ring emblem-ring--inner"></div>
+          <div class="emblem-monolith" id="emblemMonolith">
+            <div class="emblem-specular"></div>
+            <div class="emblem-core-glow"></div>
+            <svg class="emblem-svg" viewBox="0 0 120 120" fill="none">
+              <defs>
+                <linearGradient id="ntEmblemGrad" x1="0" y1="0" x2="120" y2="120">
+                  <stop offset="0%" stop-color="#FFFFFF"/>
+                  <stop offset="65%" stop-color="#dcecff"/>
+                  <stop offset="100%" stop-color="#8fc2ff"/>
+                </linearGradient>
+              </defs>
+              <path d="M24 88V32H34.5L56.5 63.5V32H66.5V88H56L34 56.5V88H24Z" fill="url(#ntEmblemGrad)"/>
+              <path d="M71.5 42V32H99V42H90.5V88H80V42H71.5Z" fill="#2a9be2"/>
+            </svg>
+            <span class="emblem-caption">NEVES TECH</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 11: FAQ ACCORDION (#faq)
+         ========================================================= -->
+    <section class="faq-section" id="faq">
+      <div class="faq-inner">
+        <h2 class="faq-title" data-i18n="faq_title">Perguntas Frequentes</h2>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-row">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq_1_q">Em quanto tempo meu site fica pronto?</span>
+              <span class="faq-toggle" aria-hidden="true">
+                <svg viewBox="0 0 22 22" fill="none">
+                  <line x1="4" y1="11" x2="18" y2="11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <line class="faq-toggle-v" x1="11" y1="4" x2="11" y2="18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq_1_a">O prazo varia de acordo com a complexidade do projeto e a rapidez no envio dos materiais. Em média, a entrega acontece entre 5 dias úteis e 3 semanas.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-row">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq_2_q">Como funciona o pagamento?</span>
+              <span class="faq-toggle" aria-hidden="true">
+                <svg viewBox="0 0 22 22" fill="none">
+                  <line x1="4" y1="11" x2="18" y2="11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <line class="faq-toggle-v" x1="11" y1="4" x2="11" y2="18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq_2_a">O pagamento pode ser realizado via Pix ou cartão. Você pode optar pelo pagamento à vista (com desconto) ou em 50% no início do projeto e 50% na entrega.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-row">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq_3_q">Vocês desenvolvem qualquer tipo de site?</span>
+              <span class="faq-toggle" aria-hidden="true">
+                <svg viewBox="0 0 22 22" fill="none">
+                  <line x1="4" y1="11" x2="18" y2="11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <line class="faq-toggle-v" x1="11" y1="4" x2="11" y2="18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq_3_a">Sim. Cada projeto da Neves Tech é desenvolvido de forma personalizada para atender às necessidades do seu negócio, seja uma landing page, site institucional ou uma solução mais completa.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-row">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq_4_q">Preciso ter todo o conteúdo pronto para começar?</span>
+              <span class="faq-toggle" aria-hidden="true">
+                <svg viewBox="0 0 22 22" fill="none">
+                  <line x1="4" y1="11" x2="18" y2="11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <line class="faq-toggle-v" x1="11" y1="4" x2="11" y2="18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq_4_a">Não. Caso seja necessário, ajudamos na estruturação completa do conteúdo para que seu site tenha uma comunicação clara, profissional e focada em resultados.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-row">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq_5_q">Como funciona a responsividade do site?</span>
+              <span class="faq-toggle" aria-hidden="true">
+                <svg viewBox="0 0 22 22" fill="none">
+                  <line x1="4" y1="11" x2="18" y2="11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <line class="faq-toggle-v" x1="11" y1="4" x2="11" y2="18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq_5_a">Todos os projetos são desenvolvidos para funcionar perfeitamente em celulares, tablets, notebooks e computadores, garantindo uma excelente experiência em qualquer tamanho de tela.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-row">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq_6_q">Como funciona o suporte após a entrega?</span>
+              <span class="faq-toggle" aria-hidden="true">
+                <svg viewBox="0 0 22 22" fill="none">
+                  <line x1="4" y1="11" x2="18" y2="11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <line class="faq-toggle-v" x1="11" y1="4" x2="11" y2="18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq_6_a">Após a entrega do projeto, você conta com suporte dedicado para resolver qualquer questão relacionada ao funcionamento do site. Além disso, estão incluídas rodadas de ajustes finos para garantir que tudo fique exatamente como esperado.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       SECTION 12: FOOTER (#contact)
+       ========================================================= -->
+  <footer class="site-footer" id="contact">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="64" height="64" rx="18" fill="#01040f"/>
+              <rect x="1.5" y="1.5" width="61" height="61" rx="16.5" stroke="#2a9be2" stroke-opacity="0.65" stroke-width="1.5"/>
+              <path d="M16 44V20h5.4l11.8 15.6V20H38v24h-5.2L21 28.4V44H16z" fill="#FFFFFF"/>
+              <path d="M40 24.5V20h14v4.5h-4.6V44h-4.8V24.5H40z" fill="#3880ff"/>
+            </svg>
+          </div>
+          <p class="footer-tagline" data-i18n="footer_tag">Sites que colocam sua marca no digital</p>
+          <p class="footer-founder" data-i18n="footer_founder">Neves Tech · Por Anthony Neves</p>
+          <a href="mailto:anthonyprofssional@gmail.com" class="footer-email js-email-link">anthonyprofssional@gmail.com</a>
+          <a href="https://wa.me/5592995240536" class="footer-whatsapp js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="footer_whatsapp_label">WhatsApp:</span> 92 995240536
+          </a>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_nav">Navegação</h4>
+          <ul>
+            <li><a href="#top" data-i18n="nav_home">Início</a></li>
+            <li><a href="#projects" data-i18n="nav_projects">Projetos</a></li>
+            <li><a href="#processo" data-i18n="footer_process">Processo</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_sections">Seções</h4>
+          <ul>
+            <li><a href="#vantagens" data-i18n="footer_advantages">Vantagens</a></li>
+            <li><a href="#resultados" data-i18n="footer_results">Resultados</a></li>
+            <li><a href="#diferenciais" data-i18n="nav_differentials">Diferenciais</a></li>
+            <li><a href="#plataforma" data-i18n="footer_platform">Plataforma</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col--legal">
+          <h4>Legal</h4>
+          <ul>
+            <li><button type="button" class="legal-link" data-legal="terms" data-i18n="legal_terms">Termos e Condições</button></li>
+            <li><button type="button" class="legal-link" data-legal="privacy" data-i18n="legal_privacy">Política de Privacidade</button></li>
+            <li><button type="button" class="legal-link" data-legal="cookies" data-i18n="legal_cookies">Política de Cookies</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="footer-copy" data-i18n="footer_copy">2026 © Neves Tech — Todos os direitos reservados</span>
+        <div class="footer-right-actions">
+          <a href="https://www.instagram.com/math_nevzx/" class="instagram-pill js-instagram-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram @math_nevzx">
+            <span class="instagram-chip" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+            </span>
+            <span class="js-instagram-handle">@math_nevzx</span>
+          </a>
+          <button type="button" class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       PROJECT PREVIEW MODAL
+       ========================================================= -->
+  <div class="project-modal project-video-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" aria-hidden="true">
+    <div class="project-modal-backdrop" data-close-modal="project"></div>
+    <div class="project-modal-frame project-video-frame" data-lenis-prevent>
+      <button type="button" class="modal-close modal-close--dark" data-close-modal="project" aria-label="Fechar projeto">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="project-modal-preview" id="projectModalPreview"></div>
+      <div class="project-modal-info">
+        <div class="project-modal-meta">
+          <span class="project-modal-badge" id="projectModalCategory"></span>
+          <h3 id="projectModalTitle"></h3>
+          <p id="projectModalDesc"></p>
+          <div class="project-modal-tags" id="projectModalTags"></div>
+        </div>
+        <a href="https://wa.me/5592995240536" class="cta-primary js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+          <span class="cta-fill cta-fill--blue" aria-hidden="true"></span>
+          <span class="cta-fill cta-fill--white" aria-hidden="true"></span>
+          <span class="cta-label" data-i18n="modal_project_cta">Solicitar projeto similar</span>
+          <span class="cta-chip" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       LEGAL MODAL
+       ========================================================= -->
+  <div class="legal-modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle" aria-hidden="true">
+    <div class="legal-modal-backdrop" data-close-modal="legal"></div>
+    <div class="legal-modal-card" data-lenis-prevent>
+      <button type="button" class="modal-close modal-close--light" data-close-modal="legal" aria-label="Fechar janela legal">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <h3 id="legalModalTitle"></h3>
+      <div class="legal-modal-body" id="legalModalBody"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       QUOTE QUALIFICATION MODAL (2-STEP WHATSAPP FUNNEL)
+       ========================================================= -->
+  <div class="quote-modal" id="quoteModal" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle" aria-hidden="true">
+    <div class="quote-modal-backdrop" data-close-modal="quote"></div>
+    <div class="quote-modal-card" data-lenis-prevent>
+      <button type="button" class="modal-close modal-close--light" data-close-modal="quote" aria-label="Fechar orçamento">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+
+      <!-- Step 1: Qualification Question -->
+      <div class="quote-step is-active" data-quote-step="1">
+        <span class="quote-kicker" data-i18n="quote_kicker">ORÇAMENTO SOB MEDIDA</span>
+        <h3 id="quoteModalTitle" data-i18n="quote_s1_title">Você busca um projeto exclusivo criado do zero para a sua marca?</h3>
+        <p class="quote-desc" data-i18n="quote_s1_desc">Todos os sites da Neves Tech são desenvolvidos sob medida, sem templates prontos, com foco em posicionamento e conversão.</p>
+        <div class="quote-actions">
+          <button type="button" class="quote-btn quote-btn--primary" data-quote-answer="yes" data-i18n="quote_yes">Sim, quero um projeto sob medida</button>
+          <button type="button" class="quote-btn quote-btn--ghost" data-quote-answer="no" data-i18n="quote_no">Não, busco algo gratuito ou template</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Budget Tiers -->
+      <div class="quote-step" data-quote-step="2" hidden>
+        <span class="quote-kicker" data-i18n="quote_s2_kicker">ETAPA 2 DE 2</span>
+        <h3 data-i18n="quote_s2_title">Qual faixa de investimento melhor se encaixa no seu momento?</h3>
+        <p class="quote-desc" data-i18n="quote_s2_desc">Selecione uma opção para iniciar o atendimento direto no WhatsApp com Anthony Neves.</p>
+        <div class="quote-tiers">
+          <button type="button" class="quote-tier-btn" data-quote-budget="Até R$ 1.500">
+            <span data-i18n="quote_b1">Até R$ 1.500</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="button" class="quote-tier-btn" data-quote-budget="De R$ 1.500 a R$ 3.000">
+            <span data-i18n="quote_b2">De R$ 1.500 a R$ 3.000</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="button" class="quote-tier-btn" data-quote-budget="De R$ 3.000 a R$ 5.000">
+            <span data-i18n="quote_b3">De R$ 3.000 a R$ 5.000</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="button" class="quote-tier-btn" data-quote-budget="Acima de R$ 5.000">
+            <span data-i18n="quote_b4">Acima de R$ 5.000</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <button type="button" class="quote-back-link" data-quote-back="1" data-i18n="quote_back">Voltar</button>
+      </div>
+
+      <!-- Polite Exit View -->
+      <div class="quote-step" data-quote-step="exit" hidden>
+        <span class="quote-kicker" data-i18n="quote_kicker">ORÇAMENTO SOB MEDIDA</span>
+        <h3 data-i18n="quote_exit_title">Tudo certo, agradecemos pelo contato!</h3>
+        <p class="quote-desc" data-i18n="quote_exit_desc">No momento, a Neves Tech atua apenas com projetos exclusivos desenvolvidos do zero. Quando decidir dar esse próximo passo com a sua marca, estaremos por aqui.</p>
+        <div class="quote-actions">
+          <button type="button" class="quote-btn quote-btn--primary" data-close-modal="quote" data-i18n="quote_exit_close">Entendi, fechar</button>
+          <button type="button" class="quote-back-link" data-quote-back="1" data-i18n="quote_back">Voltar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Local vendored Lenis & GSAP + ScrollTrigger (with graceful native fallback if unavailable) -->
+  <script src="./vendor/lenis.min.js"></script>
+  <script src="./vendor/gsap.min.js"></script>
+  <script src="./vendor/ScrollTrigger.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
